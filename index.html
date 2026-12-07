@@ -1,10 +1,53 @@
 <!doctype html>
-<html>
-  <head>
-    <title>This is the title of the webpage!</title>
-  </head>
-  <body>
-    <h1>Home Page by digiskils</h1>
-    <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101714">
+  <meta name="description" content="Build practical skills for your next big idea with DigiSkills.">
+  <title>DigiSkills — Make your next move</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--ink:#17211d;--muted:#69756e;--paper:#f5f6f1;--green:#baf36a;--line:rgba(23,33,29,.13)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .nav{height:84px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.7px}.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--green);display:grid;place-items:center;font-size:17px}.nav-links{display:flex;align-items:center;gap:32px;color:#536057;font-size:14px}.nav-links a:hover{color:#111}.nav-actions{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:700}.pill{background:var(--ink);color:white;padding:13px 20px;border-radius:999px;transition:transform .2s,background .2s}.pill:hover{background:#33423a;transform:translateY(-2px)}
+    .hero{padding:35px 0 68px}.hero-panel{min-height:510px;border-radius:30px;background:#17211d;position:relative;overflow:hidden;color:white;padding:70px;display:flex;align-items:center}.hero-panel:before{content:'';position:absolute;width:550px;height:550px;border-radius:50%;right:-80px;top:-110px;background:radial-gradient(circle at 35% 38%,#dcffad 0,#baf36a 29%,#74aa52 54%,#17211d 55%);opacity:.96}.hero-panel:after{content:'';position:absolute;width:330px;height:330px;border:1px solid rgba(255,255,255,.2);border-radius:50%;right:40px;top:5px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}.hero-copy{position:relative;z-index:1;max-width:570px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:var(--green);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:25px;height:1px;background:currentColor}.hero h1{font-family:Manrope,sans-serif;font-size:clamp(48px,6vw,76px);line-height:1.03;letter-spacing:-4.8px;margin:22px 0 18px;font-weight:700}.hero h1 span{color:var(--green)}.hero-copy>p{max-width:420px;color:#bdc6bf;font-size:16px;line-height:1.75;margin:0 0 29px}.hero-buttons{display:flex;gap:12px;align-items:center}.button{display:inline-flex;align-items:center;gap:12px;padding:15px 21px;border-radius:999px;font-weight:700;font-size:14px}.button.primary{background:var(--green);color:var(--ink)}.button.primary:hover{background:#d1ff9a}.button.ghost{border:1px solid rgba(255,255,255,.27);color:white}.button .arrow{font-size:18px;line-height:10px}.hero-note{position:absolute;right:55px;bottom:42px;z-index:2;font-size:12px;color:#213027;background:#fff;padding:11px 15px;border-radius:12px;box-shadow:0 12px 35px #0002}.hero-note strong{display:block;font-size:14px;margin-bottom:3px}
+    .stats{display:flex;align-items:center;gap:52px;padding:0 4px 68px}.stat{display:flex;align-items:center;gap:12px}.stat b{font:800 28px Manrope,sans-serif;letter-spacing:-1.3px}.stat span{font-size:12px;color:var(--muted);line-height:1.45;max-width:85px}.stat-divider{width:1px;height:36px;background:var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}.section-head .eyebrow{color:#5e7652}.section-head h2{font:700 38px/1.1 Manrope,sans-serif;letter-spacing:-1.8px;margin:13px 0 0}.text-link{font-size:14px;font-weight:700;border-bottom:1px solid #859181;padding-bottom:5px}.courses{padding:0 0 86px}.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.course-card{border:1px solid var(--line);border-radius:20px;padding:23px;background:#fff;transition:transform .2s,box-shadow .2s}.course-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #17211d12}.course-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}.course-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:#f0f6e8}.course-tag{font-size:11px;color:#50654a;background:#f0f6e8;padding:7px 10px;border-radius:999px;font-weight:700}.course-card h3{font:700 20px Manrope,sans-serif;letter-spacing:-.5px;margin:0 0 8px}.course-card p{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 22px;min-height:42px}.course-foot{padding-top:15px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#657168;font-size:12px}.course-foot a{color:#263c2a;font-weight:700}
+    .cta{margin:0 0 80px;padding:42px 48px;background:#e5f3d8;border-radius:24px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font:700 30px/1.2 Manrope,sans-serif;letter-spacing:-1px;margin:0 0 8px}.cta p{margin:0;color:#59645c;font-size:14px}.footer{border-top:1px solid var(--line);padding:25px 0 34px;display:flex;justify-content:space-between;align-items:center;color:#69756e;font-size:12px}.footer .brand{color:var(--ink);font-size:16px}.footer .brand-mark{width:27px;height:27px;border-radius:9px;font-size:13px}
+    @media(max-width:800px){.hero-panel{padding:50px 38px;min-height:570px;align-items:flex-start}.hero-panel:before{width:390px;height:390px;right:-130px;top:auto;bottom:-125px}.hero-panel:after{right:-10px;top:auto;bottom:-95px}.hero-note{right:25px;bottom:23px}.nav-links{display:none}.course-grid{grid-template-columns:1fr 1fr}.stats{gap:24px;justify-content:space-between}.stat b{font-size:23px}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}.nav{height:70px}.nav-actions{gap:12px;font-size:13px}.nav-actions .pill{padding:11px 15px}.hero{padding:18px 0 45px}.hero-panel{padding:39px 25px;min-height:590px;border-radius:23px}.hero h1{font-size:50px;letter-spacing:-3px}.hero-copy>p{font-size:14px;max-width:310px}.hero-buttons{flex-wrap:wrap}.button{padding:13px 17px}.hero-panel:before{width:310px;height:310px;right:-115px;bottom:-110px}.hero-panel:after{width:220px;height:220px;right:-50px;bottom:-65px}.hero-note{right:15px;bottom:16px;font-size:10px}.stats{padding:0 0 48px;gap:12px}.stat{display:block}.stat b{display:block;font-size:22px;margin-bottom:3px}.stat span{font-size:10px}.stat-divider{height:42px}.section-head{align-items:start;gap:12px}.section-head h2{font-size:30px}.text-link{font-size:12px;white-space:nowrap;margin-top:26px}.courses{padding-bottom:55px}.course-grid{grid-template-columns:1fr}.course-card p{min-height:0}.cta{padding:30px 24px;align-items:flex-start;flex-direction:column;margin-bottom:50px}.cta h2{font-size:26px}.footer{gap:12px;flex-wrap:wrap}.footer>span:last-child{width:100%}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="index.html" aria-label="DigiSkills home"><span class="brand-mark">✳</span>DigiSkills</a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#courses">Explore courses</a><a href="#about">Why DigiSkills</a><a href="#footer">About us</a></nav>
+    <div class="nav-actions"><a href="login.html">Log in</a><a class="pill" href="#courses">Get started <span aria-hidden="true">↗</span></a></div>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <div class="hero-panel"><div class="hero-copy">
+        <div class="eyebrow">A little learning goes a long way</div>
+        <h1>Make your<br>next move <span>matter.</span></h1>
+        <p>Big goals start with practical skills. Find your next thing to learn and make room for what’s possible.</p>
+        <div class="hero-buttons"><a class="button primary" href="#courses">Explore courses <span class="arrow" aria-hidden="true">↗</span></a><a class="button ghost" href="#about">How it works</a></div>
+      </div><div class="hero-note"><strong>Learn at your pace</strong>Small steps. Real progress.</div></div>
+    </section>
+    <section class="wrap stats" id="about" aria-label="DigiSkills at a glance">
+      <div class="stat"><b>10+</b><span>skills to explore</span></div><div class="stat-divider"></div><div class="stat"><b>100%</b><span>online learning</span></div><div class="stat-divider"></div><div class="stat"><b>∞</b><span>ways to grow</span></div>
+    </section>
+    <section class="wrap courses" id="courses">
+      <div class="section-head"><div><div class="eyebrow">Find your starting point</div><h2>Skills for what’s next.</h2></div><a class="text-link" href="product.html">See all courses ↗</a></div>
+      <div class="course-grid">
+        <article class="course-card"><div class="course-top"><span class="course-icon">✎</span><span class="course-tag">Creative</span></div><h3>Graphic Design</h3><p>Bring ideas to life with color, type, and thoughtful layouts.</p><div class="course-foot"><span>Beginner friendly</span><a href="product.html">Explore ↗</a></div></article>
+        <article class="course-card"><div class="course-top"><span class="course-icon">⌘</span><span class="course-tag">Digital</span></div><h3>Web Development</h3><p>Learn how websites work and build something of your own.</p><div class="course-foot"><span>Learn by doing</span><a href="product.html">Explore ↗</a></div></article>
+        <article class="course-card"><div class="course-top"><span class="course-icon">↗</span><span class="course-tag">Business</span></div><h3>Digital Marketing</h3><p>Reach the right people and grow an idea in the online world.</p><div class="course-foot"><span>Practical skills</span><a href="product.html">Explore ↗</a></div></article>
+      </div>
+    </section>
+    <section class="wrap cta"><div><h2>Your next chapter starts here.</h2><p>Pick a skill, make a little time, and see where it takes you.</p></div><a class="button primary" href="login.html">Join DigiSkills <span class="arrow" aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="wrap footer" id="footer"><a class="brand" href="index.html"><span class="brand-mark">✳</span>DigiSkills</a><span>Learn something. Make something. Keep going.</span><span>© 2026 DigiSkills</span></footer>
+</body>
 </html>
